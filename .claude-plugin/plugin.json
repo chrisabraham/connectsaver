@@ -6,6 +6,7 @@
     "name": "Chris Abraham",
     "url": "https://github.com/chrisabraham"
   },
+  "icon": ".claude-plugin/icon.png",
   "homepage": "https://github.com/chrisabraham/connectsaver",
   "repository": "https://github.com/chrisabraham/connectsaver",
   "license": "MIT",
