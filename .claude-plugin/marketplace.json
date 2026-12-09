@@ -1,5 +1,6 @@
 {
   "name": "connectsaver",
+  "description": "connectsaver: morning freelance job triage and pitch drafts for Claude Code.",
   "owner": {
     "name": "Chris Abraham",
     "url": "https://github.com/chrisabraham"
