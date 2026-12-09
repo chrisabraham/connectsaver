@@ -1,0 +1,14 @@
+{
+  "name": "connectsaver",
+  "owner": {
+    "name": "Chris Abraham",
+    "url": "https://github.com/chrisabraham"
+  },
+  "plugins": [
+    {
+      "name": "connectsaver",
+      "source": "./",
+      "description": "Morning freelance job triage and pitch drafts. Read-only: you always submit."
+    }
+  ]
+}

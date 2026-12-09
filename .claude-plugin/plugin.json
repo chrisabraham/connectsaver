@@ -1,0 +1,13 @@
+{
+  "name": "connectsaver",
+  "version": "0.1.0",
+  "description": "Wake up, type /connectsaver:triage, and apply only to the few freelance jobs worth your Connects. Read-only: it never applies, sends, or spends anything.",
+  "author": {
+    "name": "Chris Abraham",
+    "url": "https://github.com/chrisabraham"
+  },
+  "homepage": "https://github.com/chrisabraham/connectsaver",
+  "repository": "https://github.com/chrisabraham/connectsaver",
+  "license": "MIT",
+  "keywords": ["freelance", "upwork", "job-triage", "proposals", "claude-code", "skills"]
+}
